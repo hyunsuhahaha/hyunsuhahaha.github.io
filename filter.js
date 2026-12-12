@@ -9,12 +9,16 @@
   const LEAVE = 320;
   let timer = 0;
   // "career" is the résumé view: work, team competitions and open source. It is the default.
-  const GROUPS = {career: ['work', 'team', 'oss', 'featured']};
+  const GROUPS = {career: ['work', 'team', 'oss']};
   const matches = (li, kind) => {
     if (kind === 'all') return true;
     const cats = (li.dataset.cat || '').split(' ');
     return (GROUPS[kind] || [kind]).some(k => cats.includes(k));
   };
+
+  // Set initial visibility from the same category rules used by the buttons.
+  const initialKind = bar.querySelector('[aria-pressed="true"]')?.dataset.filter || 'career';
+  for (const li of items) li.hidden = !matches(li, initialKind);
 
   for (const button of bar.querySelectorAll('[data-filter]')) {
     const kind = button.dataset.filter, count = button.querySelector('.count');

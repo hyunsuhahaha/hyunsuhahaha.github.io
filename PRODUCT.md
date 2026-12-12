@@ -27,7 +27,7 @@ The ASCII tree leads into a chronological journey, selected public repositories 
 ## December 2026 update
 
 - Keep the ASCII tree and chronological timeline; three short selected-work links surface MES operations, REWIND and Kubernetes Optimizer.
-- REWIND and Kubernetes Optimizer remain personal projects and are visible in the career and personal filters.
+- REWIND and Kubernetes Optimizer belong to the personal filter. Career includes only work, team competitions and upstream open-source contributions.
 - New bilingual case studies cover REWIND, Kubernetes Optimizer, Foxtrot and Lily.
 - Work details keep MES operations first, then AX Hub and web-data-tool with explicit sole-developer ownership.
 - Distinguish local experiments from production outcomes and preserve documented verification limits.
