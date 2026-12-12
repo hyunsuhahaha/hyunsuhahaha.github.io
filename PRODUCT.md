@@ -31,3 +31,5 @@ The ASCII tree leads into a chronological journey, selected public repositories 
 - New bilingual case studies cover REWIND, Kubernetes Optimizer, Foxtrot and Lily.
 - Work details keep MES operations first, then AX Hub and web-data-tool with explicit sole-developer ownership.
 - Distinguish local experiments from production outcomes and preserve documented verification limits.
+
+- Open-source timeline reflects six merged upstream PRs verified on 2026-12-12: OpenTelemetry Kotlin #1542/#1554, Android #2227/#2256, Go #9515 and OpenFeature PHP contrib #226. Superseded unmerged PRs are not counted twice. Dates use merge dates (KST).
