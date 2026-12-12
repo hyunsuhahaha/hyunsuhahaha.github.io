@@ -315,3 +315,6 @@ html[data-theme="light"] .robot canvas{filter:drop-shadow(0 0 1px #1d2a3f) drop-
 @media(max-width:700px){.timeline-filter{gap:5px;padding:10px var(--gutter);margin-bottom:18px}.timeline-filter button{padding:5px 9px;font-size:10px}}
 @media(prefers-reduced-motion:reduce){.timeline-list>li{transition:none}}
 .timeline-list>li[hidden]{display:none!important}
+
+/* Selected work uses the existing heading, spacing and theme tokens. */
+.selected-work{padding-top:40px;padding-bottom:40px}.selected-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.selected-links>a{display:block;text-decoration:none;border-top:1px solid currentColor;padding-top:18px}.selected-links h3{font-size:20px;line-height:1.4;margin:0 0 10px}.selected-links p{font-size:13px;line-height:1.7;margin:0;opacity:.75}.selected-links a:hover h3{text-decoration:underline;text-underline-offset:5px}@media(max-width:700px){.selected-links{grid-template-columns:1fr;gap:24px}}

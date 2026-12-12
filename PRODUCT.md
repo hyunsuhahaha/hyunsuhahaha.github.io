@@ -23,3 +23,11 @@ The ASCII tree leads into a chronological journey, selected public repositories 
 - Never publish internal company URLs, private source, credentials or production data.
 - GitHub: hyunsuhahaha. Email: hyunsuhahaha@gmail.com.
 - Deployment: GitHub Pages, repository root, main branch.
+
+## December 2026 update
+
+- Keep the ASCII tree and chronological timeline; three short selected-work links surface MES operations, REWIND and Kubernetes Optimizer.
+- REWIND and Kubernetes Optimizer remain personal projects and are visible in the career and personal filters.
+- New bilingual case studies cover REWIND, Kubernetes Optimizer, Foxtrot and Lily.
+- Work details keep MES operations first, then AX Hub and web-data-tool with explicit sole-developer ownership.
+- Distinguish local experiments from production outcomes and preserve documented verification limits.

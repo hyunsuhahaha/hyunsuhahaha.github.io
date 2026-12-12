@@ -9,7 +9,7 @@
   const LEAVE = 320;
   let timer = 0;
   // "career" is the résumé view: work, team competitions and open source. It is the default.
-  const GROUPS = {career: ['work', 'team', 'oss']};
+  const GROUPS = {career: ['work', 'team', 'oss', 'featured']};
   const matches = (li, kind) => {
     if (kind === 'all') return true;
     const cats = (li.dataset.cat || '').split(' ');
