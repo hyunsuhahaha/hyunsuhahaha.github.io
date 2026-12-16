@@ -12,8 +12,6 @@ html[data-theme="light"] .friend::before{background:#4b2b3c33}
 .friend.is-hopping{animation:friend-hop .6s cubic-bezier(.3,1.6,.5,1)}
 .friend-note{position:absolute;top:2%;left:78%;color:var(--accent,var(--ink));font:20px/1 system-ui,sans-serif;pointer-events:none;animation:friend-note 2.4s ease-in-out infinite;animation-delay:var(--beat,0s)}
 .friend-burst{position:fixed;z-index:60;pointer-events:none;font:18px/1 system-ui,sans-serif;color:#ff7fb0;animation:friend-burst .9s ease-out forwards}
-.friend-row{position:absolute;display:flex;z-index:3}
-.friend-row .friend{position:relative}
 @keyframes friend-dance{0%,100%{transform:translateY(0) rotate(-6deg) scale(1.015,.98)}25%{transform:translateY(-7%) rotate(2deg) scale(.97,1.03)}50%{transform:translateY(0) rotate(6deg) scale(1.03,.97)}75%{transform:translateY(-10%) rotate(-2deg) scale(.98,1.02)}}
 @keyframes friend-shadow{0%,50%,100%{transform:scaleX(1);opacity:.8}25%,75%{transform:scaleX(.75);opacity:.4}}
 @keyframes friend-note{0%,100%{transform:translateY(8px) rotate(-10deg);opacity:.2}50%{transform:translateY(-12px) rotate(12deg);opacity:1}}
@@ -22,27 +20,15 @@ html[data-theme="light"] .friend::before{background:#4b2b3c33}
 
 /* Where they live on the home page. */
 .friend-by-name{left:calc(var(--gutter) + clamp(300px,27vw,390px));top:33%;--size:104px}
-.friends-by-tree{right:calc(var(--gutter) + 44px);bottom:30px;--size:118px}
-.friends-by-tree .friend+.friend{margin-left:-18px}
-.selected-work{position:relative}
-.friend-on-work{right:calc(var(--gutter) + 12px);top:12px;--size:100px}
 .friend-in-log{top:50%;margin-top:calc(var(--size)/-2);left:76%;margin-left:calc(var(--size)/-2);--size:108px}
-.milestone[data-side="right"]>.friend-in-log{left:24%}
-.friends-in-log{top:60%;left:76%;transform:translate(-50%,-50%);--size:104px}
-#work{position:relative}
 .footer{position:relative}
-.friends-in-footer{right:var(--gutter);top:44px;--size:132px}
-.friends-in-footer .friend+.friend{margin-left:-14px}
-@media(max-width:1000px){.friends-in-footer{--size:92px}.friends-by-tree{--size:88px}.friend-by-name{display:none}}
+.friend-in-footer{right:var(--gutter);top:44px;--size:124px}
+@media(max-width:1000px){.friend-in-footer{--size:92px}.friend-by-name{display:none}}
 @media(max-width:700px){
-  .friend,.friend-row{pointer-events:none}
+  .friend{pointer-events:none}
   .friend-by-name{display:block;left:auto;right:calc(var(--gutter) - 4px);top:178px;--size:66px}
-  .friends-by-tree{display:none}
-  .friend-on-work{--size:68px;top:26px;right:var(--gutter)}
-  .friend-in-log,.milestone[data-side="right"]>.friend-in-log{left:auto;right:-8px;top:18px;margin:0;--size:34px}
-  .friend-in-log.at-top{top:4px;right:0;--size:60px}
-  .friends-in-log{display:none}
-  .friends-in-footer{top:8px;right:calc(var(--gutter) - 6px);--size:60px}
+  .friend-in-log{display:none}
+  .friend-in-footer{top:8px;--size:60px}
   .friend-note{font-size:14px}
 }
 /* Detail pages: one friend at the right of the title. */
@@ -59,7 +45,7 @@ html[data-theme="light"] .friend::before{background:#4b2b3c33}
 
 .friends-paused .friend-body,.friends-paused .friend::before,.friends-paused .friend-note,.friends-paused .sparkle{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.friend-body,.friend::before,.friend.is-hopping{animation:none}.friend-note,.friend-peek,.sparkles{display:none}}
-@media print{.friend,.friend-row,.sparkles{display:none}}
+@media print{.friend,.sparkles{display:none}}
 
 /* ---- Princess switch ---- */
 .princess-switch{display:grid;place-items:center;width:32px;height:32px;padding:0;border:1px solid #ff9cc4;border-radius:50%;background:transparent;color:#ff8fbc;cursor:pointer;transition:transform .2s,background .2s}
