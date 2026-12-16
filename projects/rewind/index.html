@@ -6,17 +6,19 @@
 <meta name="description" content="REWIND — 장애 증상이 사라진 뒤에도 원인을 추적할 수 있도록, 장애 전후의 커널 이벤트를 기록하고 증거로 보존하는 Linux 노드용 도구.">
 <title>REWIND — Hyunsu Lee</title>
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
-<script>(()=>{let l,t;try{l=localStorage.getItem("lang");t=localStorage.getItem("theme")}catch(e){}const d=document.documentElement;d.lang=l==="ko"?"ko":"en";d.dataset.theme=t==="light"?"light":"dark"})()</script>
+<script>(()=>{let l,t;try{l=localStorage.getItem("lang");t=localStorage.getItem("theme")}catch(e){}const d=document.documentElement;d.lang=l==="ko"?"ko":"en";d.dataset.theme=t==="light"?"light":"dark";try{if(localStorage.getItem("princess")==="1"){d.dataset.princess="";d.dataset.theme="light"}}catch(e){}})()</script>
 <style>html[lang="ko"] .t[lang="en"],html[lang="en"] .t[lang="ko"]{display:none}</style>
 <link rel="stylesheet" href="../../assets/detail.css?v=20261113a">
-<script src="../../prefs.js?v=20261113a" defer></script>
+<link rel="stylesheet" href="../../assets/friends.css?v=20261216a">
+<script src="../../assets/friends.js?v=20261216a" defer></script>
+<script src="../../prefs.js?v=20261216a" defer></script>
 <script src="../../assets/detail.js?v=20261113a" defer></script>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
     <a class="back" href="../../#journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span class="t" lang="en">Back to timeline</span><span class="t" lang="ko">타임라인으로</span></a>
-    <div class="top-right"><a class="btn" href="https://github.com/hyunsuhahaha/rewind" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><div class="prefs" role="group" aria-label="Display settings"><div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set-lang="ko">KOR</button><button type="button" data-set-lang="en">ENG</button></div><button type="button" class="theme-switch" data-toggle-theme aria-label="Toggle dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div></div>
+    <div class="top-right"><a class="btn" href="https://github.com/hyunsuhahaha/rewind" target="_blank" rel="noopener noreferrer">GitHub <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><div class="prefs" role="group" aria-label="Display settings"><div class="lang-switch" role="group" aria-label="Language"><button type="button" data-set-lang="ko">KOR</button><button type="button" data-set-lang="en">ENG</button></div><button type="button" class="princess-switch" data-toggle-princess aria-label="Turn princess mode on" aria-pressed="false"><svg viewBox="0 0 64 44" aria-hidden="true"><path d="M27 27 18 43l7-2 4 3 3-13 3 13 4-3 7 2-9-16zM24 20C16 6 6 1 4 6c-3 8-2 20 1 26 3 5 13 1 19-5zM40 20C48 6 58 1 60 6c3 8 2 20-1 26-3 5-13 1-19-5z"/><rect x="26" y="13" width="12" height="15" rx="5"/></svg></button><button type="button" class="theme-switch" data-toggle-theme aria-label="Toggle dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button></div></div>
   </div>
   <header class="hero">
     <p class="eyebrow"><span class="t" lang="en">Personal project · Solo development</span><span class="t" lang="ko">개인 프로젝트 · 1인 개발</span></p>

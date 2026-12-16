@@ -26,6 +26,8 @@ node check-companions.cjs
 - `tree.js`: rotating ASCII tree and seventeen technology fruit; names appear on hover/focus.
 - `timeline.js`, `emblems.js`: chronological milestones, ASCII symbols and electrical accents.
 - `companions.js`: GPT/Codex, Claude and Gemini typing, stashing, resolving conflicts and pushing little commits to the tree. These are visual events; no Git commands execute.
+- `prefs.js`: language, dark/light and princess mode switches, shared by every page.
+- `assets/friends.css`, `assets/friends.js`: dancing friends on every page and the pink princess mode (ribbon button), layered over the light theme.
 - `assets/`: self-hosted fonts, resume, technology icons and companion marks.
 - `projects/mes-anomaly-detection/`, `index/`: retained previous project/index URLs.
 
@@ -40,4 +42,5 @@ GitHub Pages serves the repository root on `main`. `.nojekyll` bypasses Jekyll p
 - Gemini: unmodified official four-color sparkle linked by [Gemini](https://gemini.google.com/).
 - Dongguk symbol: [official university UI](https://www.dongguk.edu/page/103).
 - Army emblem: [ROK Army official profile](https://x.com/ROK_Army).
+- Dancing friends (Chiikawa, Hachiware, Usagi): sprites from the Foxtrot hackathon demo app. Characters © nagano; fan use, not covered by any license in this repository.
 - Flag reference: [Ministry of the Interior and Safety](https://www.mois.go.kr/chd/sub/a05/birth/screen.do).
