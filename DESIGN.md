@@ -8,7 +8,7 @@ ASCII roots continue into a semantic chronological timeline. The centre activati
 
 Space Grotesk carries identity/headings; IBM Plex Mono and Consolas carry code/data/ASCII. Fonts are self-hosted. Animations share pause/offscreen behavior and respect reduced motion.
 
-Dancing friends stand in the empty side of timeline rows, beside the name, tree and headings, and occasionally peek from the bottom edge; they never cover text or links at rest. They stop with the pause button and reduced motion.
+Dancing friends stay few: one by the name, one beside the Foxtrot row, one in the footer, one per detail page, and a rare peek from the bottom edge on the home page. They never cover text or links at rest. They stop with the pause button and reduced motion.
 
 Princess mode is a third look over the light theme: blush ground, rose accent, bows, rounded cards, lace footer, drifting hearts, and crowns or bows on the friends. The default look is unchanged.
 

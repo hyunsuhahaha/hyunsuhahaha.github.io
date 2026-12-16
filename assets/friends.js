@@ -1,5 +1,5 @@
 'use strict';
-// Dancing friends on every page, plus the falling sparkles of princess mode. Purely decorative.
+// A few dancing friends (three on the home page, one per detail page), plus the falling sparkles of princess mode. Purely decorative.
 (() => {
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -13,27 +13,13 @@
     el.innerHTML = '<span class="friend-body"></span>' + (note ? '<span class="friend-note">♪</span>' : '');
     return el;
   }
-  function row(place, kinds) {
-    const el = document.createElement('div');
-    el.className = `friend-row ${place}`;
-    el.setAttribute('aria-hidden', 'true');
-    kinds.forEach((kind, i) => el.append(friend(kind, '', i !== 1)));
-    return el;
-  }
   const put = (selector, el) => document.querySelector(selector)?.append(el);
 
   if (document.getElementById('scene')) {
     put('.hero', friend('hachiware', 'friend-by-name', true));
-    put('.hero', row('friends-by-tree', ['chiikawa', 'usagi']));
-    put('.selected-work', friend('usagi', 'friend-on-work', true));
-    put('.footer', row('friends-in-footer', ['hachiware', 'chiikawa', 'usagi']));
-    // Timeline rows leave one side empty; a friend dances there and folds away with its row.
-    const log = (href, el) => document.querySelector(`.timeline-list a[href$="${href}"]`)?.closest('li').append(el);
-    log('work/noxglobal/', friend('chiikawa', 'friend-in-log at-top', true));
-    log('projects/foxtrot/', row('friends-in-log', ['hachiware', 'chiikawa', 'usagi']));
-    log('opentelemetry-kotlin/pull/1542', friend('usagi', 'friend-in-log', true));
-    log('php-sdk-contrib/pull/226', friend('hachiware', 'friend-in-log', true));
-    log('opentelemetry-go/pull/9515', friend('chiikawa', 'friend-in-log', true));
+    put('.footer', friend('usagi', 'friend-in-footer', true));
+    // The Foxtrot row leaves one side empty; a friend dances there and folds away with its row.
+    document.querySelector('.timeline-list a[href$="projects/foxtrot/"]')?.closest('li').append(friend('chiikawa', 'friend-in-log', true));
   } else {
     put('.wrap > .hero', friend(pick(KINDS), 'friend-by-title', true));
   }
@@ -64,9 +50,9 @@
     for (let i = 0; i < 9; i++) burst(box.left + box.width / 2, box.top + box.height / 3, 'friend-burst', ['♥', '♡', '✦', '♪'], 170);
   });
 
-  // Now and then someone pops up from the bottom edge, dances and leaves.
+  // Home page only: once in a while someone pops up from the bottom edge, dances and leaves.
   function peek() {
-    const next = () => setTimeout(peek, 12000 + Math.random() * 9000);
+    const next = () => setTimeout(peek, 60000 + Math.random() * 30000);
     if (document.hidden || paused()) return next();
     const el = friend(pick(KINDS), 'friend-peek', true);
     el.style[pick(['left', 'right'])] = 2 + Math.random() * 14 + '%';
@@ -75,7 +61,7 @@
     setTimeout(() => el.classList.remove('is-up'), 5500);
     setTimeout(() => { el.remove(); next(); }, 6400);
   }
-  setTimeout(peek, 5000);
+  if (motion) setTimeout(peek, 25000);
 
   // Princess mode: hearts and sparkles drift down, and the pointer leaves a small trail.
   let layer = null, lastTrail = 0;
