@@ -1,0 +1,50 @@
+/* AX Hub architecture explorer: projected 3D layers on a canvas, HTML nodes on top. */
+.arch{margin:8px 0 0;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+.arch-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.arch-bar .label{font:11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.arch-modes{display:flex;gap:6px;flex-wrap:wrap}
+.arch-modes button,.arch-step button{font:500 12px var(--sans);color:var(--muted);background:none;border:1px solid var(--line-2);border-radius:5px;padding:6px 10px;cursor:pointer;transition:color .2s,background .2s}
+.arch-modes button:hover,.arch-step button:hover{color:var(--ink)}
+.arch-modes button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.arch-body{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:560px}
+.arch-stage{position:relative;overflow:hidden;cursor:grab;touch-action:none;outline:none;border-right:1px solid var(--line)}
+.arch-stage:active{cursor:grabbing}
+.arch-stage:focus-visible{box-shadow:inset 0 0 0 2px var(--ink)}
+.arch-stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.arch-hint{position:absolute;left:14px;bottom:12px;margin:0;font:11px var(--mono);color:var(--muted);pointer-events:none}
+.arch-node{position:absolute;left:0;top:0;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;max-width:150px;padding:7px 10px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface);color:var(--ink);font:500 12.5px/1.25 var(--sans);text-align:center;cursor:pointer;transition:opacity .25s,border-color .2s,background .2s;white-space:nowrap}
+.arch-node small{display:none;font:10px var(--mono);letter-spacing:.03em;color:var(--muted)}
+.arch-node:hover small,.arch-node:focus-visible small,.arch-node[aria-pressed="true"] small{display:block}
+.arch-node:hover{border-color:var(--ink)}
+.arch-node.is-dim{opacity:.28}
+.arch-node.is-on{border-color:var(--blue);background:var(--blue-bg);color:var(--blue)}
+.arch-node.is-on small{color:var(--blue)}
+.arch-node[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.arch-panel{display:flex;flex-direction:column;padding:20px 22px;gap:14px}
+.arch-panel .kicker{margin:0;font:11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.arch-panel h3{margin:0;font:500 22px/1.25 var(--head);letter-spacing:-.02em;color:var(--ink)}
+.arch-panel dl{margin:0;display:grid;gap:12px}
+.arch-panel dt{margin:0 0 4px;font:11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.arch-panel dd{margin:0;font-size:14.5px;line-height:1.6;color:var(--body)}
+.arch-panel dd.warn{color:var(--red)}
+.arch-step{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.arch-step span{flex:1;font:12px var(--mono);color:var(--muted);text-align:center}
+.arch-step[hidden]{display:none}
+.arch-legend{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 16px;border-top:1px solid var(--line);font:11px var(--mono);color:var(--muted)}
+.arch-legend i{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px;vertical-align:-1px}
+
+/* decision cards */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 0}
+.card{padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.card h3{margin:0 0 10px;font:500 16px/1.35 var(--head);color:var(--ink)}
+.card dl{margin:0;display:grid;gap:8px}
+.card dt{font:10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card dd{margin:2px 0 0;font-size:14px;line-height:1.55;color:var(--body)}
+.card dd.cost{color:var(--yellow)}
+.story{margin:14px 0 0;padding:14px 18px;border-left:2px solid var(--line-2);border-radius:0}
+.story h3{margin:0 0 6px;font:500 16px/1.35 var(--head);color:var(--ink)}
+.story p{margin:0;font-size:14.5px;line-height:1.65;color:var(--body)}
+.story p+p{margin-top:6px}
+
+@media(max-width:900px){.arch-body{grid-template-columns:1fr}.arch-stage{height:440px;border-right:0;border-bottom:1px solid var(--line)}.cards{grid-template-columns:1fr}}
+@media(max-width:560px){.arch-stage{height:380px}.arch-node{font-size:11px;padding:5px 7px;max-width:110px}.arch-node small{display:none}}
